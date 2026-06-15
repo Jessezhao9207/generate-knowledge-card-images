@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识卡片生图生成器"
+  short_description: "Turn content into 3:4 card prompts and generated images"
+  default_prompt: "Use $generate-knowledge-card-images to turn my material into standalone 3:4 vertical knowledge-card image prompts, then generate the finished card images."
